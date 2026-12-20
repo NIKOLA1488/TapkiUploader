@@ -1,5 +1,4 @@
 # TapkiUploader
-[readme_tapkiuploader.md](https://github.com/user-attachments/files/36618298/readme_tapkiuploader.md)
 ```text
  _____           _    _ _   _       _                 _
 |_   _|_ _ _ __ | | _(_) | | |_ __ | | ___   __ _  __| | ___ _ __
